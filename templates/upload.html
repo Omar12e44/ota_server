@@ -1,0 +1,398 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subir Firmware - OTA ESP32</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        min-height: 100vh;
+        padding: 20px;
+      }
+
+      .container {
+        max-width: 800px;
+        margin: 0 auto;
+        background: white;
+        border-radius: 20px;
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+        overflow: hidden;
+      }
+
+      .header {
+        background: linear-gradient(135deg, #2c3e50 0%, #3498db 100%);
+        color: white;
+        padding: 30px;
+        text-align: center;
+      }
+
+      .header h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+
+      .header p {
+        opacity: 0.9;
+        font-size: 1.1em;
+      }
+
+      .content {
+        padding: 40px;
+      }
+
+      .upload-form {
+        background: #f8f9fa;
+        border-radius: 15px;
+        padding: 30px;
+        margin-bottom: 30px;
+      }
+
+      .form-group {
+        margin-bottom: 25px;
+      }
+
+      .form-group label {
+        display: block;
+        margin-bottom: 8px;
+        font-weight: bold;
+        color: #495057;
+      }
+
+      .form-group input[type="text"],
+      .form-group input[type="file"] {
+        width: 100%;
+        padding: 15px;
+        border: 2px solid #dee2e6;
+        border-radius: 10px;
+        font-size: 1em;
+        transition: border-color 0.3s ease;
+      }
+
+      .form-group input[type="text"]:focus,
+      .form-group input[type="file"]:focus {
+        outline: none;
+        border-color: #007bff;
+      }
+      .file-input-wrapper {
+        position: relative;
+        display: block;
+        width: 100%;
+      }
+
+      .file-input-custom {
+        display: block;
+        width: 100%;
+        padding: 20px;
+        background: white;
+        border: 2px dashed #dee2e6;
+        border-radius: 10px;
+        text-align: center;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        font-weight: normal;
+        margin: 0;
+      }
+
+      .file-input-custom:hover {
+        border-color: #007bff;
+        background: #f8f9fa;
+      }
+
+      .file-input-custom.has-file {
+        border-color: #28a745;
+        background: #d4edda;
+      }
+
+      .file-input-hidden {
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+        width: 100%;
+        height: 100%;
+        cursor: pointer;
+        z-index: -1;
+      }
+
+      .btn {
+        padding: 15px 30px;
+        border: none;
+        border-radius: 50px;
+        font-size: 1.1em;
+        font-weight: bold;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        text-decoration: none;
+      }
+
+      .btn-primary {
+        background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+        color: white;
+      }
+
+      .btn-secondary {
+        background: linear-gradient(135deg, #6c757d 0%, #495057 100%);
+        color: white;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+      }
+
+      .actions {
+        display: flex;
+        gap: 15px;
+        justify-content: space-between;
+        flex-wrap: wrap;
+      }
+
+      .flash-messages {
+        margin-bottom: 20px;
+      }
+
+      .flash {
+        padding: 15px;
+        border-radius: 8px;
+        margin-bottom: 10px;
+      }
+
+      .flash-success {
+        background-color: #d4edda;
+        border: 1px solid #c3e6cb;
+        color: #155724;
+      }
+
+      .flash-error {
+        background-color: #f8d7da;
+        border: 1px solid #f5c6cb;
+        color: #721c24;
+      }
+
+      .info-box {
+        background: #e7f3ff;
+        border: 1px solid #b8daff;
+        border-radius: 10px;
+        padding: 20px;
+        margin-bottom: 20px;
+      }
+
+      .info-box h3 {
+        color: #004085;
+        margin-bottom: 10px;
+      }
+
+      .info-box ul {
+        color: #004085;
+        margin-left: 20px;
+      }
+
+      .progress-bar {
+        width: 100%;
+        height: 20px;
+        background: #e9ecef;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-top: 10px;
+        display: none;
+      }
+
+      .progress-fill {
+        height: 100%;
+        background: linear-gradient(135deg, #28a745 0%, #20c997 100%);
+        width: 0%;
+        transition: width 0.3s ease;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <div class="header">
+        <h1>📤 Subir Firmware</h1>
+        <p>Omar Basaldua Gonzalez - 2022371134</p>
+      </div>
+
+      <div class="content">
+        {% with messages = get_flashed_messages(with_categories=true) %} {% if
+        messages %}
+        <div class="flash-messages">
+          {% for category, message in messages %}
+          <div class="flash flash-{{ category }}">{{ message }}</div>
+          {% endfor %}
+        </div>
+        {% endif %} {% endwith %}
+
+        <div class="info-box">
+          <h3>📋 Instrucciones</h3>
+          <ul>
+            <li>
+              Solo se permiten archivos con extensión <strong>.bin</strong>
+            </li>
+            <li>Tamaño máximo: <strong>16 MB</strong></li>
+            <li>
+              El firmware anterior se guardará como backup automáticamente
+            </li>
+            <li>
+              La versión debe seguir el formato:
+              <strong>x.y.z</strong> (ejemplo: 1.2.3)
+            </li>
+          </ul>
+        </div>
+
+        <form
+          class="upload-form"
+          method="POST"
+          enctype="multipart/form-data"
+          id="uploadForm"
+        >
+          <div class="form-group">
+            <label for="version">🏷️ Versión del Firmware</label>
+            <input
+              type="text"
+              id="version"
+              name="version"
+              placeholder="Ejemplo: 1.0.1"
+              value="1.0.0"
+              required
+            />
+          </div>
+
+          <div class="form-group">
+            <label for="file">📁 Archivo de Firmware (.bin)</label>
+            <div class="file-input-wrapper">
+              <input
+                type="file"
+                id="file"
+                name="file"
+                class="file-input-hidden"
+                accept=".bin"
+                required
+              />
+              <label for="file" class="file-input-custom" id="fileInputCustom">
+                <span id="fileInputText"
+                  >🔍 Haz clic aquí para seleccionar un archivo .bin</span
+                >
+              </label>
+            </div>
+          </div>
+
+          <div class="progress-bar" id="progressBar">
+            <div class="progress-fill" id="progressFill"></div>
+          </div>
+
+          <div class="actions">
+            <a href="/" class="btn btn-secondary">⬅️ Volver al Dashboard</a>
+            <button type="submit" class="btn btn-primary" id="submitBtn">
+              🚀 Subir Firmware
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script>
+      // Manejo del input de archivo personalizado
+      const fileInput = document.getElementById("file");
+      const fileInputCustom = document.getElementById("fileInputCustom");
+      const fileInputText = document.getElementById("fileInputText");
+      const uploadForm = document.getElementById("uploadForm");
+      const progressBar = document.getElementById("progressBar");
+      const progressFill = document.getElementById("progressFill");
+      const submitBtn = document.getElementById("submitBtn");
+
+      fileInput.addEventListener("change", function (e) {
+        const file = e.target.files[0];
+        if (file) {
+          if (file.name.toLowerCase().endsWith(".bin")) {
+            fileInputText.textContent = `📄 ${file.name} (${(
+              file.size /
+              1024 /
+              1024
+            ).toFixed(2)} MB)`;
+            fileInputCustom.classList.add("has-file");
+          } else {
+            alert("⚠️ Solo se permiten archivos .bin");
+            fileInput.value = "";
+            fileInputText.textContent =
+              "🔍 Haz clic aquí para seleccionar un archivo .bin";
+            fileInputCustom.classList.remove("has-file");
+          }
+        } else {
+          fileInputText.textContent =
+            "🔍 Haz clic aquí para seleccionar un archivo .bin";
+          fileInputCustom.classList.remove("has-file");
+        }
+      });
+
+      // Simulación de progreso de upload
+      uploadForm.addEventListener("submit", function (e) {
+        const file = fileInput.files[0];
+        if (!file) {
+          e.preventDefault();
+          alert("⚠️ Por favor selecciona un archivo");
+          return;
+        }
+
+        if (!file.name.toLowerCase().endsWith(".bin")) {
+          e.preventDefault();
+          alert("⚠️ Solo se permiten archivos .bin");
+          return;
+        }
+
+        // Mostrar barra de progreso
+        progressBar.style.display = "block";
+        submitBtn.disabled = true;
+        submitBtn.textContent = "📤 Subiendo...";
+
+        // Simular progreso
+        let progress = 0;
+        const progressInterval = setInterval(() => {
+          progress += Math.random() * 15;
+          if (progress > 90) progress = 90;
+          progressFill.style.width = progress + "%";
+        }, 100);
+
+        // El formulario se enviará normalmente
+      });
+
+      // Drag and drop functionality
+      fileInputCustom.addEventListener("dragover", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        this.style.borderColor = "#007bff";
+        this.style.background = "#f8f9fa";
+      });
+
+      fileInputCustom.addEventListener("dragleave", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        this.style.borderColor = "#dee2e6";
+        this.style.background = "white";
+      });
+
+      fileInputCustom.addEventListener("drop", function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        this.style.borderColor = "#dee2e6";
+        this.style.background = "white";
+
+        const files = e.dataTransfer.files;
+        if (files.length > 0) {
+          fileInput.files = files;
+          fileInput.dispatchEvent(new Event("change"));
+        }
+      });
+    </script>
+  </body>
+</html>

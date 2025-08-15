@@ -1,0 +1,108 @@
+2025-08-14 12:46:24,507 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8080
+ * Running on http://192.168.100.5:8080
+2025-08-14 12:46:24,508 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-08-14 12:46:24,513 - werkzeug - INFO -  * Restarting with stat
+2025-08-14 12:46:24,634 - werkzeug - WARNING -  * Debugger is active!
+2025-08-14 12:46:24,648 - werkzeug - INFO -  * Debugger PIN: 196-391-734
+2025-08-14 12:48:47,240 - app - INFO - [2025-08-14 12:48:47] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:48:47,241 - app - INFO - [2025-08-14 12:48:47] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:48:47,246 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:48:47] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:48:47,276 - app - INFO - [2025-08-14 12:48:47] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:48:47,279 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:48:47] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:48:47,285 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:48:47] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:48:47,288 - app - INFO - [2025-08-14 12:48:47] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:48:47,290 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:48:47] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:07,428 - app - INFO - [2025-08-14 12:49:07] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:07,429 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:07] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:49:07,434 - app - INFO - [2025-08-14 12:49:07] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:07,435 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:07] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:49:36,695 - app - INFO - [2025-08-14 12:49:36] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:36,697 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:36] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:49:36,702 - app - INFO - [2025-08-14 12:49:36] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:36,706 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:36] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:49:37,855 - app - INFO - [2025-08-14 12:49:37] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:37,860 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:37] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:38,610 - app - INFO - [2025-08-14 12:49:38] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:38,613 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:38] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:40,345 - app - INFO - [2025-08-14 12:49:40] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:40,349 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:40] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:40,709 - app - INFO - [2025-08-14 12:49:40] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:40,713 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:40] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:40,880 - app - INFO - [2025-08-14 12:49:40] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:40,882 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:40] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:41,041 - app - INFO - [2025-08-14 12:49:41] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:41,043 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:41] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:41,207 - app - INFO - [2025-08-14 12:49:41] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:41,209 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:41] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:41,372 - app - INFO - [2025-08-14 12:49:41] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:41,374 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:41] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:41,525 - app - INFO - [2025-08-14 12:49:41] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:41,528 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:41] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:41,690 - app - INFO - [2025-08-14 12:49:41] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:41,693 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:41] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:41,857 - app - INFO - [2025-08-14 12:49:41] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:41,860 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:41] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:42,008 - app - INFO - [2025-08-14 12:49:42] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:42,010 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:42] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:42,180 - app - INFO - [2025-08-14 12:49:42] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:42,185 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:42] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:42,358 - app - INFO - [2025-08-14 12:49:42] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:42,360 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:42] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:42,526 - app - INFO - [2025-08-14 12:49:42] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:42,529 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:42] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:42,675 - app - INFO - [2025-08-14 12:49:42] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:42,678 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:42] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:42,842 - app - INFO - [2025-08-14 12:49:42] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:42,844 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:42] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:43,011 - app - INFO - [2025-08-14 12:49:43] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:43,014 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:43] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:49:43,176 - app - INFO - [2025-08-14 12:49:43] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:49:43,179 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:49:43] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 12:50:31,440 - app - INFO - [2025-08-14 12:50:31] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:50:31,443 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:50:31] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:50:31,446 - app - INFO - [2025-08-14 12:50:31] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:50:31,447 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:50:31] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:50:31,605 - app - INFO - [2025-08-14 12:50:31] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:50:31,605 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:50:31] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:50:31,611 - app - INFO - [2025-08-14 12:50:31] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:50:31,612 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:50:31] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 12:52:21,503 - app - INFO - [2025-08-14 12:52:21] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 12:52:21,516 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 12:52:21] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 14:40:32,455 - app - INFO - [2025-08-14 14:40:32] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 14:40:32,456 - app - INFO - [2025-08-14 14:40:32] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 14:40:32,498 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 14:40:32] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 14:40:32,515 - app - INFO - [2025-08-14 14:40:32] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 14:40:32,518 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 14:40:32] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 14:40:32,545 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 14:40:32] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 14:40:32,549 - app - INFO - [2025-08-14 14:40:32] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 14:40:32,557 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 14:40:32] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 14:40:35,174 - app - INFO - [2025-08-14 14:40:35] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 14:40:35,177 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 14:40:35] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 14:40:35,183 - app - INFO - [2025-08-14 14:40:35] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 14:40:35,184 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 14:40:35] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:43,876 - app - INFO - [2025-08-14 15:04:43] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:43,880 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:43] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:43,889 - app - INFO - [2025-08-14 15:04:43] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:43,890 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:43] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:44,821 - app - INFO - [2025-08-14 15:04:44] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:44,830 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:44] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:44,835 - app - INFO - [2025-08-14 15:04:44] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:44,836 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:44] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:44,958 - app - INFO - [2025-08-14 15:04:44] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:44,959 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:44] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:44,966 - app - INFO - [2025-08-14 15:04:44] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:44,968 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:44] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:45,124 - app - INFO - [2025-08-14 15:04:45] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:45,125 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:45] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:45,128 - app - INFO - [2025-08-14 15:04:45] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:45,128 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:45] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:45,272 - app - INFO - [2025-08-14 15:04:45] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:45,273 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:45] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:45,279 - app - INFO - [2025-08-14 15:04:45] GET http://192.168.100.5:8080/ota/test - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:45,280 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:45] "GET /ota/test HTTP/1.1" 200 -
+2025-08-14 15:04:45,761 - app - INFO - [2025-08-14 15:04:45] GET http://192.168.100.5:8080/ota/info - User-Agent: Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/138.0.0.0 Safari/537.36
+2025-08-14 15:04:45,799 - werkzeug - INFO - 192.168.100.5 - - [14/Aug/2025 15:04:45] "GET /ota/info HTTP/1.1" 200 -
+2025-08-14 18:43:52,876 - werkzeug - INFO -  * Detected change in '/Users/omar/Documents/UTEQ/DesarrolloInteligent/ota/backend/app.py', reloading
+2025-08-14 18:43:52,987 - werkzeug - INFO -  * Restarting with stat
